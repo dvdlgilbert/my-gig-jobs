@@ -24,6 +24,7 @@ import ClientListReport from './components/reports/ClientListReport';
 import IncomeStatementReport from './components/reports/IncomeStatementReport';
 import ExpensesStatementReport from './components/reports/ExpensesStatementReport';
 import CashFlowReport from './components/reports/CashFlowReport';
+import TaxAnalysisReport from './components/reports/TaxAnalysisReport';
 import SplashScreen from './components/SplashScreen';
 
 /**
@@ -42,7 +43,8 @@ type View =
   | 'report-client-list' 
   | 'report-income-statement' 
   | 'report-expenses-statement' 
-  | 'report-cash-flow';
+  | 'report-cash-flow'
+  | 'report-tax-analysis';
 
 
 const App: React.FC = () => {
@@ -304,6 +306,7 @@ const App: React.FC = () => {
               else if (r === 'income-statement') setView('report-income-statement');
               else if (r === 'expenses-statement') setView('report-expenses-statement');
               else if (r === 'cash-flow') setView('report-cash-flow');
+              else if (r === 'tax-analysis') setView('report-tax-analysis');
             }}
             onBack={() => setView('list')}
             language={settings.language}
@@ -326,6 +329,14 @@ const App: React.FC = () => {
           <ExpensesStatementReport 
             gigs={gigs}
             currencySymbol={currency.symbol}
+            language={settings.language}
+            onBack={() => setView('reports-hub')}
+          />
+        ) : view === 'report-tax-analysis' ? (
+          <TaxAnalysisReport
+            gigs={gigs}
+            currencySymbol={currency.symbol}
+            currencyCode={currency.code}
             language={settings.language}
             onBack={() => setView('reports-hub')}
           />
