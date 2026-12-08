@@ -232,6 +232,18 @@ export const translations = {
     itemRecord: 'record',
     itemRecords: 'records',
     jobNumber: 'Job #',
+    taxAnalysisReport: 'Tax Analysis Report',
+    taxAnalysisReportDesc: 'Visualize period income split across net income, taxes, and expenses.',
+    periodIncomeBreakdown: 'Period Income Breakdown',
+    legendNet: 'Net',
+    legendTax: 'Tax',
+    legendExp: 'Exp',
+    currencyAmountLabel: 'Currency Amount',
+    noTaxDataInPeriod: 'No income, tax, or expense records found for this period.',
+    taxAnalysisBadge: 'Tax Breakdown',
+    quartersLabel: 'Quarters',
+    halfYearsLabel: 'Half Years',
+    monthsLabel: 'Months',
   },
   es: {
     appName: 'Mis Trabajos GiG',
@@ -395,6 +407,18 @@ export const translations = {
     itemRecord: 'registro',
     itemRecords: 'registros',
     jobNumber: 'Trabajo #',
+    taxAnalysisReport: 'Informe de Análisis Fiscal',
+    taxAnalysisReportDesc: 'Visualice los ingresos del período divididos en ingreso neto, impuestos y gastos.',
+    periodIncomeBreakdown: 'Desglose de Ingresos del Período',
+    legendNet: 'Neto',
+    legendTax: 'Imp.',
+    legendExp: 'Gastos',
+    currencyAmountLabel: 'Monto en Moneda',
+    noTaxDataInPeriod: 'No se encontraron registros de ingresos, impuestos o gastos para este período.',
+    taxAnalysisBadge: 'Análisis Fiscal',
+    quartersLabel: 'Trimestres',
+    halfYearsLabel: 'Semestres',
+    monthsLabel: 'Meses',
   },
   zh: {
     appName: '我的零工',
@@ -558,6 +582,18 @@ export const translations = {
     itemRecord: '条记录',
     itemRecords: '条记录',
     jobNumber: '工作 #',
+    taxAnalysisReport: '税务分析报表',
+    taxAnalysisReportDesc: '可视化展示期间收入在净收入、税费和支出之间的比例分布。',
+    periodIncomeBreakdown: '期间收入明细',
+    legendNet: '净收入',
+    legendTax: '税费',
+    legendExp: '支出',
+    currencyAmountLabel: '货币金额',
+    noTaxDataInPeriod: '该期间内未找到收入、税费或支出记录。',
+    taxAnalysisBadge: '税务占比',
+    quartersLabel: '季度',
+    halfYearsLabel: '半年',
+    monthsLabel: '月份',
   }
 };
 
@@ -565,4 +601,5 @@ export const translations = {
 export const useTranslation = (lang: Language) => {
   return translations[lang];
 };
+  
 
