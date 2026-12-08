@@ -2,10 +2,10 @@ import React from 'react';
 import type { Language } from '../../types';
 import { translations } from '../../translations';
 import ArrowLeftIcon from '../icons/ArrowLeftIcon';
-import { Users, TrendingUp, DollarSign, Receipt } from 'lucide-react';
+import { Users, TrendingUp, DollarSign, Receipt, PieChart } from 'lucide-react';
 
 interface ReportsHubProps {
-  onSelectReport: (report: 'client-list' | 'income-statement' | 'expenses-statement' | 'cash-flow') => void;
+  onSelectReport: (report: 'client-list' | 'income-statement' | 'expenses-statement' | 'cash-flow' | 'tax-analysis') => void;
   onBack: () => void;
   language: Language;
 }
@@ -57,6 +57,17 @@ const ReportsHub: React.FC<ReportsHubProps> = ({ onSelectReport, onBack, languag
       bgColor: '#f5f3ff',
       iconColor: '#7c3aed',
       buttonBg: '#7c3aed',
+    },
+    {
+      id: 'tax-analysis' as const,
+      title: t.taxAnalysisReport,
+      description: t.taxAnalysisReportDesc,
+      icon: PieChart,
+      badge: t.taxAnalysisBadge,
+      badgeColor: '#d97706',
+      bgColor: '#fef3c7',
+      iconColor: '#d97706',
+      buttonBg: '#d97706',
     },
   ];
 
@@ -192,3 +203,4 @@ const ReportsHub: React.FC<ReportsHubProps> = ({ onSelectReport, onBack, languag
 };
 
 export default ReportsHub;
+
